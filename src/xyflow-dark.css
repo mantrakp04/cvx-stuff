@@ -1,0 +1,47 @@
+/* Override every white surface in ReactFlow */
+
+.react-flow__controls {
+  box-shadow: none !important;
+  border: 1px solid #1e2228 !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+  background: #101214 !important;
+}
+
+.react-flow__controls-button {
+  background: #101214 !important;
+  border-color: #1e2228 !important;
+  color: #5a6270 !important;
+  fill: #5a6270 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #1e2228 !important;
+  color: #c8cdd4 !important;
+  fill: #c8cdd4 !important;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor !important;
+}
+
+.react-flow__minimap {
+  background: #101214 !important;
+  border: 1px solid #1e2228 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+.react-flow__minimap-svg {
+  background: #101214 !important;
+}
+
+.react-flow__minimap-mask {
+  fill: rgba(8, 9, 10, 0.8) !important;
+  stroke: none !important;
+}
+
+.react-flow__minimap-node {
+  fill: #2a3038 !important;
+  stroke: none !important;
+}

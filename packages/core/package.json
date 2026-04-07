@@ -1,0 +1,17 @@
+{
+  "name": "@convex-dev/derived-tables",
+  "version": "0.1.0",
+  "description": "Incrementally maintained derived tables for Convex",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./triggers": "./src/triggers.ts",
+    "./examples": "./src/examples.ts"
+  },
+  "files": ["src"],
+  "peerDependencies": {
+    "convex": "^1.17.0",
+    "convex-helpers": ">=0.1.0"
+  }
+}

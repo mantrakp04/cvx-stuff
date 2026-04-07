@@ -1,0 +1,9 @@
+node_modules/
+node_modules *
+dist/
+.bun/
+.vite/
+bun.lock
+.env
+.env.local
+.DS_Store
